@@ -1,0 +1,27 @@
+|                             | GTA III | GTA VC | GTA SA | re3 | reVC | GTA SA: DE |
+| --------------------------- | ------- | ------ | ------ | --- | ---- | ---------- |
+| CS support                  | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | ✓          |
+| JS support                  | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| FXT files support           | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| FxtStore                    | ✓       | ✓      | ✓      | ✓   | ✓    | ⚠(2)       |
+| log(...)                    | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| showTextBox(...)            | ✓       | ✓      | ✓      | ✓   | ✓    | 🗙          |
+| op(...)                     | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| version in menu             | ✓       | ✓      | ✓      | ✓   | ✓    | 🗙          |
+| new custom commands         | ✓       | ✓      | 🗙      | ✓   | ✓    | ✓          |
+| custom commands in main.scm | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | 🗙          |
+| Memory Read and Write       | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| Memory.Translate            | 🗙       | 🗙      | 🗙      | ✓   | ✓    | 🗙          |
+| Memory.Fn                   | ✓       | ✓      | ✓      | ✓   | ✓    | 🗙          |
+| hot reload of cs scripts    | ✓       | ✓      | 🗙      | ✓   | ✓    | ✓          |
+| hot reload of js scripts    | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| hot reload of fxt files     | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| scm log                     | ✓       | ✓      | 🗙(3)   | ✓   | ✓    | ✓          |
+| VS Code typings             | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+
+---
+
+* ⚠(1) - only with CLEO 4 library
+* ⚠(2) - GTA SA: DE does not support private FXT storage, all scripts use and modify one shared storage
+* 🗙(3) - available as a separate plugin https://github.com/JuniorDjjr/scrlog
+
