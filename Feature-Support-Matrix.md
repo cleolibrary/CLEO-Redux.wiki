@@ -23,5 +23,5 @@
 
 * ⚠(1) - only with CLEO 4 library
 * ⚠(2) - GTA SA: DE does not support private FXT storage, all scripts use and modify one shared storage
-* 🗙(3) - available as a separate plugin https://github.com/JuniorDjjr/scrlog
+* 🗙(3) - available as [a separate plugin](https://github.com/JuniorDjjr/scrlog) 
 
