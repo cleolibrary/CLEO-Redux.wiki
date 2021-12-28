@@ -1,7 +1,7 @@
 |                             | GTA III | GTA VC | GTA SA | re3 | reVC | GTA SA: DE |
 | --------------------------- | ------- | ------ | ------ | --- | ---- | ---------- |
-| CS support                  | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | ✓          |
-| JS support                  | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | ✓          |
+| [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)                  | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
 | FXT files support           | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
 | FxtStore                    | ✓       | ✓      | ✓      | ✓   | ✓    | ⚠(2)       |
 | log(...)                    | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
