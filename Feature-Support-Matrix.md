@@ -2,8 +2,8 @@
 | --------------------------- | ------- | ------ | ------ | --- | ---- | ---------- |
 | [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | ✓          |
 | [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)                  | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
-| FXT files support           | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
-| FxtStore                    | ✓       | ✓      | ✓      | ✓   | ✓    | ⚠(2)       |
+| [FXT files support](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md)           | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
+| [FxtStore](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md#fxtstore)                    | ✓       | ✓      | ✓      | ✓   | ✓    | ⚠(2)       |
 | log(...)                    | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
 | showTextBox(...)            | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
 | op(...)                     | ✓       | ✓      | ✓      | ✓   | ✓    | ✓          |
