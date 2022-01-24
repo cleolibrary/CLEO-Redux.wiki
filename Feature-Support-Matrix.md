@@ -1,4 +1,4 @@
-|                                                                                         | GTA III | GTA VC | GTA SA | re3 | reVC | GTA III: DE | GTA VC: DE | GTA SA: DE |
+|                                                                                         | III | VC | SA | re3 | reVC | III: DE | VC: DE | SA: DE |
 | --------------------------------------------------------------------------------------- | ------- | ------ | ------ | --- | ---- | ----------- | ---------- | ---------- |
 | [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | 🗙           | 🗙          | ✓          |
 | [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)              | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
