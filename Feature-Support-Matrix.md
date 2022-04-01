@@ -9,7 +9,7 @@
 | op(...)                                                                                 | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | version in menu                                                                         | ✓       | ✓      | ✓      | ✓   | ✓    | 🗙           | 🗙          | 🗙          |
 | [new custom commands](https://github.com/cleolibrary/CLEO-Redux#custom-commands)        | ✓       | ✓      | 🗙      | ✓   | ✓    | ✓           | ✓          | ✓          |
-| usage of custom commands in main.scm                                                    | ✓       | ✓      | ⚠(1)   | ✓   | ✓    | 🗙           | 🗙          | ✓          |
+| usage of custom commands in main.scm                                                    | ✓       | ✓      | 🗙   | ✓   | ✓    | 🗙           | 🗙          | ✓          |
 | Memory Read and Write                                                                   | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | Memory.Translate                                                                        | 🗙       | 🗙      | 🗙      | ✓   | ✓    | 🗙           | 🗙          | 🗙          |
 | Memory.Fn                                                                               | ✓       | ✓      | ✓      | ✓   | ✓    | ✓        | ✓       | ✓       |
