@@ -15,7 +15,6 @@
 | hot reload of cs scripts                                                                | ✓   | ✓   | 🗙    | ✓   | ✓    | 🗙       | 🗙      | ✓      | 🗙       |
 | hot reload of js scripts                                                                | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
 | hot reload of fxt files                                                                 | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | 🗙      | ✓      | 🗙       |
-| scm log                                                                                 | ✓   | ✓   | 🗙(3) | ✓   | ✓    | ✓       | ✓      | ✓      | 🗙       |
 | VS Code typings                                                                         | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
 
 ---
