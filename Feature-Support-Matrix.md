@@ -6,9 +6,8 @@
 | [FxtStore](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md#fxtstore) | ✓       | ✓      | ✓      | ✓   | ✓    | ⚠(2)           | 🗙          | ⚠(2)       |
 | log(...)                                                                                | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | showTextBox(...)                                                                        | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | 🗙          | ✓          |
-| op(...)                                                                                 | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | version in menu                                                                         | ✓       | ✓      | ✓      | ✓   | ✓    | 🗙           | 🗙          | 🗙          |
-| [new custom commands](https://github.com/cleolibrary/CLEO-Redux#custom-commands)        | ✓       | ✓      | 🗙      | ✓   | ✓    | ✓           | ✓          | ✓          |
+| [custom commands](https://library.sannybuilder.com/)        | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | usage of custom commands in main.scm                                                    | ✓       | ✓      | 🗙   | ✓   | ✓    | 🗙           | 🗙          | ✓          |
 | Memory Read and Write                                                                   | ✓       | ✓      | ✓      | ✓   | ✓    | ✓           | ✓          | ✓          |
 | Memory.Translate                                                                        | 🗙       | 🗙      | 🗙      | ✓   | ✓    | 🗙           | 🗙          | 🗙          |
