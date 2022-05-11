@@ -24,4 +24,3 @@
 - ✗ - feature is unsupported
 - ⚠(1) - feature is supported only with [CLEO 4 library](https://github.com/cleolibrary/CLEO4) installed
 - ⚠(2) - GTA III: DE and GTA SA: DE do not support private FXT storage, all scripts use and modify one shared storage
-- ✗(3) - available as [a separate plugin](https://github.com/JuniorDjjr/scrlog)
