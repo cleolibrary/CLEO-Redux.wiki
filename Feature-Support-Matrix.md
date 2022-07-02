@@ -1,21 +1,21 @@
-|                                                                                         | III | VC  | SA   | re3 | reVC | III: DE | VC: DE | SA: DE | Unknown |
-| --------------------------------------------------------------------------------------- | --- | --- | ---- | --- | ---- | ------- | ------ | ------ | ------- |
-| [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓   | ✓   | ⚠(1) | ✓   | ✓    | ✗       | ✗      | ✓      | ✗       |
-| [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)              | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| [FXT files support](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md) | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✗      | ✓      | ✗       |
-| [FxtStore](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md#fxtstore) | ✓   | ✓   | ✓    | ✓   | ✓    | ⚠(2)    | ✗      | ⚠(2)   | ✗       |
-| log(...)                                                                                | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| showTextBox(...)                                                                        | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✗      | ✓      | ✗       |
-| version in menu                                                                         | ✓   | ✓   | ✓    | ✓   | ✓    | ✗       | ✗      | ✗      | ✗       |
-| [custom commands](https://library.sannybuilder.com/)                                    | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| usage of custom commands in main.scm                                                    | ✓   | ✓   | ✗    | ✓   | ✓    | ✗       | ✗      | ✓      | ✗       |
-| Memory Read and Write                                                                   | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| Memory.Translate                                                                        | ✗   | ✗   | ✗    | ✓   | ✓    | ✗       | ✗      | ✗      | ✗       |
-| Memory.Fn                                                                               | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| hot reload of cs scripts                                                                | ✓   | ✓   | ✗    | ✓   | ✓    | ✗       | ✗      | ✓      | ✗       |
-| hot reload of js scripts                                                                | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
-| hot reload of fxt files                                                                 | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✗      | ✓      | ✗       |
-| VS Code typings                                                                         | ✓   | ✓   | ✓    | ✓   | ✓    | ✓       | ✓      | ✓      | ✓       |
+|                                                                                         | III | VC  | SA   | re3 | reVC | IV | III: DE | VC: DE | SA: DE | Unknown |
+| --------------------------------------------------------------------------------------- | --- | --- | ---- | --- | ---- | ------- | ------- | ------ | ------ | ------- |
+| [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓   | ✓   | ⚠(1) | ✓   | ✓   | ✗ | ✗       | ✗      | ✓      | ✗       |
+| [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)              | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| [FXT files support](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md) | ✓   | ✓   | ✓    | ✓   | ✓   | ✗ | ✓       | ✗      | ✓      | ✗       |
+| [FxtStore](https://github.com/cleolibrary/CLEO-Redux/blob/master/using-fxt.md#fxtstore) | ✓   | ✓   | ✓    | ✓   | ✓   | ✗ | ⚠(2)    | ✗      | ⚠(2)   | ✗       |
+| log(...)                                                                                | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| showTextBox(...)                                                                        | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✗      | ✓      | ✗       |
+| version in menu                                                                         | ✓   | ✓   | ✓    | ✓   | ✓   | ✗ | ✗       | ✗      | ✗      | ✗       |
+| [custom commands](https://library.sannybuilder.com/)                                    | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| usage of custom commands in main.scm                                                    | ✓   | ✓   | ✗    | ✓   | ✓   | ✗ | ✗       | ✗      | ✓      | ✗       |
+| Memory Read and Write                                                                   | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| Memory.Translate                                                                        | ✗   | ✗   | ✗    | ✓   | ✓   | ✗ | ✗       | ✗      | ✗      | ✗       |
+| Memory.Fn                                                                               | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| hot reload of cs scripts                                                                | ✓   | ✓   | ✗    | ✓   | ✓   | ✗ | ✗       | ✗      | ✓      | ✗       |
+| hot reload of js scripts                                                                | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
+| hot reload of fxt files                                                                 | ✓   | ✓   | ✓    | ✓   | ✓   | ✗ | ✓       | ✗      | ✓      | ✗       |
+| VS Code typings                                                                         | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓       | ✓      | ✓      | ✓       |
 
 ---
 
