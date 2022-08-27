@@ -1,4 +1,4 @@
-|                                                                                         | III | VC  | SA   | re3 | reVC | Bully | IV | III: DE | VC: DE | SA: DE | Unknown |
+|                                                                                         | III | VC  | SA   | re3 (32 bit) | reVC (32 bit) | Bully | IV | III: DE | VC: DE | SA: DE | Unknown |
 | --------------------------------------------------------------------------------------- | --- | --- | ---- | --- | ---- | ------- |------- | ------- | ------ | ------ | ------- |
 | [CS support](https://github.com/cleolibrary/CLEO-Redux#custom-scripts)                  | ✓   | ✓   | ⚠(1) | ✓   | ✓   | ✗ | ✗ | ✗       | ✗      | ✓      | ✗       |
 | [JS support](https://github.com/cleolibrary/CLEO-Redux#javascript-support)              | ✓   | ✓   | ✓    | ✓   | ✓   | ✓ | ✓ | ✓       | ✓      | ✓      | ✓       |
