@@ -22,4 +22,4 @@
 - ✓ - feature is supported
 - ✗ - feature is unsupported
 - ⚠(1) - feature is supported only with [CLEO 4 library](https://github.com/cleolibrary/CLEO4) installed
-- ⚠(2) - this game doesn't support a private FXT storage, all scripts use and modify one shared storage
+- ⚠(2) - this game doesn't support a [private FXT storage](https://re.cleo.li/docs/en/using-fxt.html#fxtstore), all scripts use and modify one shared storage
