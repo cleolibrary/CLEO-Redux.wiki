@@ -2,8 +2,8 @@
 | ------------------------------------------------------------------------------- | --- | --- | ---- | ------------ | ------------ | ------------- | ------------- | ----- | --- | ------- | ------ | ------ | ------- |
 | [CS support](https://re.cleo.li/docs/en/compiled-scripts.html)                  | ✓   | ✓   | ⚠(1) | ✓            | ✗            | ✓             | ✗             | ✗     | ✗   | ✗       | ✗      | ✓      | ✗       |
 | [JS support](https://re.cleo.li/docs/en/javascript.html)                        | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✓      | ✓      | ✓       |
-| [FXT files support](https://re.cleo.li/docs/en/using-fxt.html#static-fxt-files) | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✗      | ✓      | ✗       |
-| [FxtStore](https://re.cleo.li/docs/en/using-fxt.html#fxtstore)                  | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ⚠(2)  | ⚠(2)   | ⚠(2)    | ✗      | ⚠(2)   | ✗       |
+| [FXT files support](https://re.cleo.li/docs/en/using-fxt.html#static-fxt-files) | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ⚠(3)      | ✓      | ✗       |
+| [FxtStore](https://re.cleo.li/docs/en/using-fxt.html#fxtstore)                  | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ⚠(2)  | ⚠(2)   | ⚠(2)    | ⚠(2,3)      | ⚠(2)   | ✗       |
 | log(...)                                                                        | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✓      | ✓      | ✓       |
 | showTextBox(...)                                                                | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✗      | ✓      | ✗       |
 | version in menu                                                                 | ✓   | ✓   | ✓    | ✓            | ✗            | ✓             | ✗             | ✗     | ✗   | ✗       | ✗      | ✗      | ✗       |
@@ -12,7 +12,7 @@
 | Memory.Translate                                                                | ✗   | ✗   | ✗    | ✓            | ✓            | ✓             | ✓             | ✗     | ✗   | ✗       | ✗      | ✗      | ✗       |
 | hot reload of cs scripts                                                        | ✓   | ✓   | ✗    | ✓            | ✗            | ✓             | ✗             | ✗     | ✗   | ✗       | ✗      | ✓      | ✗       |
 | hot reload of js scripts                                                        | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✓      | ✓      | ✓       |
-| hot reload of fxt files                                                         | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✗      | ✓      | ✗       |
+| hot reload of fxt files                                                         | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ⚠(3)      | ✓      | ✗       |
 | VS Code typings                                                                 | ✓   | ✓   | ✓    | ✓            | ✓            | ✓             | ✓             | ✓     | ✓   | ✓       | ✓      | ✓      | ✓       |
 
 ---
@@ -23,3 +23,4 @@
 - ✗ - feature is unsupported
 - ⚠(1) - feature is supported only with [CLEO 4 library](https://github.com/cleolibrary/CLEO4) installed
 - ⚠(2) - this game doesn't support a [private FXT storage](https://re.cleo.li/docs/en/using-fxt.html#fxtstore), all scripts use and modify one shared storage
+- ⚠(3) - Since v1.5.0
